@@ -33,5 +33,6 @@
 <img alt="Git" src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge" height="25"/>
 <img alt="VS Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge" height="25"/>
 </div>
+<br>
 
 ![Hits](https://hits.sh/github.com/jeelvekaria.svg?style=for-the-badge&label=Profile%20Views&color=e05d44)
