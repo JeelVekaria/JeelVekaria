@@ -34,8 +34,4 @@
 <img alt="VS Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge" height="25"/>
 </div>
 
-## Stats
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jeelvekaria&langs_count=4&hide=jupyter%20notebook&theme=radical)](https://github.com/jeelvekaria/github-readme-stats)
-![jeel's GitHub stats](https://github-readme-stats.vercel.app/api?username=jeelvekaria&show_icons=true&theme=radical)
-
 ![Hits](https://hits.sh/github.com/jeelvekaria.svg?style=for-the-badge&label=Profile%20Views&color=e05d44)
